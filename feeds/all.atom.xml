@@ -25,7 +25,7 @@
   <updated>2017-06-23T16:53:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2017-06-23:graphql-in-the-python-world.html</id>
-  <summary type="text">A dive into what Graphql is, and how the python world is trying to get in on the action.</summary>
+  <summary type="text">A dive into what Graphql is, and how the Python world is trying to get in on the action.</summary>
   <category term="python" label="python"/>
   <category term="graphql" label="graphql"/>
   <category term="rest" label="REST"/>
@@ -33,7 +33,7 @@
   <category term="web" label="web"/>
 </entry>
 <entry>
-  <title>Only Real-Time will Remain Standing</title>
+  <title>Only Real-Time Will Remain Standing</title>
   <link href="https://nafiulis.me/only-real-time-will-remain-standing.html" rel="alternate"/>
   <published>2015-11-21T12:14:00+06:00</published>
   <updated>2015-11-21T12:14:00+06:00</updated>
@@ -52,7 +52,7 @@
   <updated>2015-09-27T14:35:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2015-09-27:setting-up-rethinkdb-with-lunchy.html</id>
-  <summary type="text">A tutorial on how to set up Rethinkdb as a service that can be easily started and stopped using lunchy,a popular gem that wraps launchctl.</summary>
+  <summary type="text">A tutorial on how to set up Rethinkdb as a service that can be easily started and stopped using lunchy, a popular gem that wraps launchctl.</summary>
   <category term="rethinkdb" label="Rethinkdb"/>
   <category term="databases" label="databases"/>
   <category term="nosql" label="nosql"/>
@@ -81,7 +81,7 @@
   <updated>2015-05-11T15:42:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2015-05-11:potential-pythonic-pitfalls.html</id>
-  <summary type="text">A few common pitfalls new programmers fall into when using python.</summary>
+  <summary type="text">A few common pitfalls new programmers fall into when using Python.</summary>
   <category term="python" label="python"/>
   <category term="problems" label="problems"/>
 </entry>
@@ -150,7 +150,7 @@
   <updated>2015-01-17T12:09:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2015-01-17:pycharm-the-good-parts-i.html</id>
-  <summary type="text">This is the first in a series of tutorials that explores all the good features pycharm has to offer. This post explores the best way to start out a project using PyCharm and goes onto explore both keyboard shortcuts and navigation.</summary>
+  <summary type="text">This is the first in a series of tutorials that explores all the good features pycharm has to offer. This post explores the best way to start out a project using PyCharm and goes on to explore both keyboard shortcuts and navigation.</summary>
   <category term="pycharm" label="pycharm"/>
   <category term="python" label="python"/>
   <category term="ide" label="ide"/>
@@ -164,7 +164,7 @@
   <updated>2015-01-06T14:51:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2015-01-06:making-a-static-blog-with-pelican.html</id>
-  <summary type="text">Think of this as a post on all the good features that Pelican has to offer. It shows you the best way to start your blog, write your content and change your blog to however you see fit.</summary>
+  <summary type="text">Think of this as a post on all the good features that Pelican has to offer. It shows you the best way to start your blog, write your content and change your blog however you see fit.</summary>
   <category term="python" label="python"/>
   <category term="pelican" label="pelican"/>
   <category term="static-blog-generator" label="static-blog-generator"/>
@@ -176,7 +176,7 @@
   <updated>2014-11-22T21:32:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-11-22:kotlin-koans-i.html</id>
-  <summary type="text">The first part in a series of posts on my journey to learn a new programming language called &quot;Kotlin&quot; from Jetbrains, the makers of PyCharm and other IntelliJ based IDEs like RubyMine.</summary>
+  <summary type="text">The first part in a series of posts on my journey to learn a new programming language called &quot;Kotlin&quot; from Jetbrains, the makers of PyCharm and other IntelliJ-based IDEs like RubyMine.</summary>
   <category term="kotlin" label="kotlin"/>
   <category term="scala" label="scala"/>
   <category term="java" label="java"/>
@@ -190,20 +190,20 @@
   <updated>2014-10-24T11:16:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-10-24:making-dash-doctests-using-sphinx-and-doc2dash.html</id>
-  <summary type="text">A short video tutorial on how to generate dash doctests for third party python libraries.</summary>
+  <summary type="text">A short video tutorial on how to generate dash doctests for third-party Python libraries.</summary>
   <category term="python" label="python"/>
   <category term="sphinx" label="sphinx"/>
   <category term="dash" label="dash"/>
   <category term="doc2dah" label="doc2dah"/>
 </entry>
 <entry>
-  <title>A Todo app with flask and Pony</title>
+  <title>A Todo app with Flask and Pony</title>
   <link href="https://nafiulis.me/a-todo-app-with-flask-and-pony.html" rel="alternate"/>
   <published>2014-10-09T12:30:00+06:00</published>
   <updated>2014-10-09T12:30:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-10-09:a-todo-app-with-flask-and-pony.html</id>
-  <summary type="text">Pony is a new ORM in the python world that is simply amazing. It uses python's native generator syntax for queries. It has some of the most easiest to use tools for making models I've ever seen. Its even more efficient than both Django and SQLAlchemy when it comes to query generation. Looking at all these features I decided to make a simple Todo app with flask-restful and pony.</summary>
+  <summary type="text">Pony is a new ORM in the Python world that is simply amazing. It uses Python's native generator syntax for queries. It has some of the easiest-to-use tools for making models I've ever seen. It's even more efficient than both Django and SQLAlchemy when it comes to query generation. Looking at all these features, I decided to make a simple Todo app with flask-restful and pony.</summary>
   <category term="python" label="python"/>
   <category term="pony" label="pony"/>
   <category term="flask" label="flask"/>
@@ -241,7 +241,7 @@
   <updated>2014-10-07T22:54:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-10-07:i-can't-love-you-again.html</id>
-  <summary type="text">&quot;Avatar: The Last Airbender&quot; is one of my all time favorites. However its successor, the &quot;Legend of Korra&quot; fails to live up to that legacy. This a full blown rant.</summary>
+  <summary type="text">&quot;Avatar: The Last Airbender&quot; is one of my all-time favorites. However, its successor, &quot;The Legend of Korra&quot;, fails to live up to that legacy. This is a full-blown rant.</summary>
   <category term="korra" label="korra"/>
   <category term="anime" label="anime"/>
   <category term="nickelodeon" label="nickelodeon"/>
@@ -266,7 +266,7 @@
   <updated>2014-07-15T00:48:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-07-15:why-you-should-be-using-pyenv.html</id>
-  <summary type="text">Pyenv allows you to effortlessly manage different python versions on your machine. Only works on *nix systems.</summary>
+  <summary type="text">Pyenv allows you to effortlessly manage different Python versions on your machine. Only works on *nix systems.</summary>
   <category term="pyenv" label="pyenv"/>
   <category term="python" label="python"/>
   <category term="tools" label="tools"/>
@@ -278,12 +278,12 @@
   <updated>2014-07-11T17:54:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-07-11:a-note-about-twitter.html</id>
-  <summary type="text">How to get more out of twitter.</summary>
+  <summary type="text">How to get more out of Twitter.</summary>
   <category term="twitter" label="twitter"/>
   <category term="learning" label="learning"/>
 </entry>
 <entry>
-  <title>Watch out iPython here comes b(i)python!</title>
+  <title>Watch out iPython, here comes b(i)python!</title>
   <link href="https://nafiulis.me/watch-out-ipython-here-comes-bpython.html" rel="alternate"/>
   <published>2014-05-20T20:21:00+06:00</published>
   <updated>2014-05-20T20:21:00+06:00</updated>
@@ -315,7 +315,7 @@
   <updated>2014-04-29T17:54:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-04-29:rifts-in-the-community.html</id>
-  <summary type="text">Why and how I started with python. How python has changed while I've been in the community and the current challenges that the community continues to face.</summary>
+  <summary type="text">Why and how I started with python. How Python has changed while I've been in the community, and the current challenges that the community continues to face.</summary>
   <category term="python" label="python"/>
   <category term="community" label="community"/>
   <category term="languages" label="languages"/>
@@ -370,7 +370,7 @@
   <updated>2013-12-11T00:58:00+06:00</updated>
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2013-12-11:fabric-entry-creation.html</id>
-  <summary type="text">How to create a fabric command line argument. In this example, I create a blog entry creation function.</summary>
+  <summary type="text">How to create a fabric command-line argument. In this example, I create a blog entry creation function.</summary>
   <category term="firsts" label="firsts"/>
   <category term="post" label="post"/>
   <category term="fabric" label="fabric"/>
