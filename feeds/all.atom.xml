@@ -5,7 +5,22 @@
 <link href="https://nafiulis.me/" rel="alternate"/>
 <link href="https://nafiulis.me/feeds/all.atom.xml" rel="self"/>
 <id>http://nafiulis.me/</id>
-<updated>2018-02-03T21:41:00+06:00</updated>
+<updated>2026-12-25T00:16:00+06:00</updated>
+<entry>
+  <title>Qwen4 and Muse Glimmer 1.5 have changed the game</title>
+  <link href="https://nafiulis.me/qwen4-and-muse-glimmer-1-5-have-changed-the-game.html" rel="alternate"/>
+  <published>2026-12-25T00:16:00+06:00</published>
+  <updated>2026-12-25T00:16:00+06:00</updated>
+  <author><name>Nafiul Islam</name></author>
+  <id>tag:nafiulis.me,2026-12-25:qwen4-and-muse-glimmer-1-5-have-changed-the-game.html</id>
+  <summary type="text">These two new models came out in quick succession and have completely changed my expectations of local AI. But I feel this is just the beginning.</summary>
+  <category term="ai" label="ai"/>
+  <category term="local-models" label="local-models"/>
+  <category term="llm" label="llm"/>
+  <category term="programming" label="programming"/>
+  <category term="qwen" label="qwen"/>
+  <category term="muse-glimmer" label="muse-glimmer"/>
+</entry>
 <entry>
   <title>What Heroku Should Do</title>
   <link href="https://nafiulis.me/what-Heroku-should-do.html" rel="alternate"/>
