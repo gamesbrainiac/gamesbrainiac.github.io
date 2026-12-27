@@ -57,7 +57,7 @@
   <summary type="text">An essay on why real-time applications will be the only ones left standing in the long run.</summary>
   <category term="essay" label="essay"/>
   <category term="real-time" label="real-time"/>
-  <category term="programming-languages" label="programming-languages"/>
+  <category term="languages" label="languages"/>
   <category term="databases" label="databases"/>
 </entry>
 <entry>
@@ -83,7 +83,6 @@
   <summary type="text">A post on why Python 3.5 might actually make Python 3 relevant now, talking about two really good PEPs.</summary>
   <category term="python" label="python"/>
   <category term="async-await" label="async-await"/>
-  <category term="python3" label="python3"/>
   <category term="type-hints" label="type-hints"/>
   <category term="pep" label="pep"/>
   <category term="pep-484" label="pep-484"/>
@@ -111,7 +110,6 @@
   <category term="community" label="community"/>
   <category term="stackoverflow" label="StackOverflow"/>
   <category term="elections" label="elections"/>
-  <category term="newbies" label="newbies"/>
 </entry>
 <entry>
   <title>Productivity Tricks</title>
@@ -122,10 +120,6 @@
   <id>tag:nafiulis.me,2015-04-17:productivity-tricks.html</id>
   <summary type="text">A relatively short post on some of the tricks I employ to stay productive.</summary>
   <category term="productivity" label="productivity"/>
-  <category term="pomodoro" label="pomodoro"/>
-  <category term="time-boxing" label="time-boxing"/>
-  <category term="willpower" label="willpower"/>
-  <category term="motivation" label="motivation"/>
 </entry>
 <entry>
   <title>The Deceptive Anagram Question</title>
@@ -196,7 +190,7 @@
   <category term="scala" label="scala"/>
   <category term="java" label="java"/>
   <category term="jvm" label="jvm"/>
-  <category term="language" label="language"/>
+  <category term="languages" label="languages"/>
 </entry>
 <entry>
   <title>Making dash doctests using sphinx and doc2dash</title>
@@ -209,7 +203,6 @@
   <category term="python" label="python"/>
   <category term="sphinx" label="sphinx"/>
   <category term="dash" label="dash"/>
-  <category term="doc2dah" label="doc2dah"/>
 </entry>
 <entry>
   <title>A Todo app with Flask and Pony</title>
@@ -248,6 +241,7 @@
   <summary type="text">A quick introduction to schemas in Postgresql.</summary>
   <category term="sql" label="sql"/>
   <category term="postgresql" label="postgresql"/>
+  <category term="databases" label="databases"/>
 </entry>
 <entry>
   <title>I can't love you again</title>
@@ -260,7 +254,6 @@
   <category term="korra" label="korra"/>
   <category term="anime" label="anime"/>
   <category term="nickelodeon" label="nickelodeon"/>
-  <category term="dimartino" label="dimartino"/>
 </entry>
 <entry>
   <title>The Dumb get Dumber</title>
@@ -270,9 +263,7 @@
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2014-08-16:the-dumb-get-dumber.html</id>
   <summary type="text">Welcome to the education gap.</summary>
-  <category term="education" label="education"/>
-  <category term="universities" label="universities"/>
-  <category term="mooc" label="mooc"/>
+  <category term="learning" label="learning"/>
 </entry>
 <entry>
   <title>Why you should be using Pyenv</title>
@@ -375,7 +366,6 @@
   <category term="ide" label="IDE"/>
   <category term="pycharm" label="pycharm"/>
   <category term="jetbrains" label="jetbrains"/>
-  <category term="issues" label="issues"/>
   <category term="python" label="python"/>
 </entry>
 <entry>
@@ -386,8 +376,6 @@
   <author><name>Nafiul Islam</name></author>
   <id>tag:nafiulis.me,2013-12-11:fabric-entry-creation.html</id>
   <summary type="text">How to create a fabric command-line argument. In this example, I create a blog entry creation function.</summary>
-  <category term="firsts" label="firsts"/>
-  <category term="post" label="post"/>
   <category term="fabric" label="fabric"/>
   <category term="python" label="python"/>
 </entry>
