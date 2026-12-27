@@ -5,7 +5,17 @@
 <link href="https://nafiulis.me/" rel="alternate"/>
 <link href="https://nafiulis.me/feeds/all.atom.xml" rel="self"/>
 <id>http://nafiulis.me/</id>
-<updated>2026-12-25T00:16:00+06:00</updated>
+<updated>2026-12-27T19:30:00+06:00</updated>
+<entry>
+  <title>Altitude Over Depth</title>
+  <link href="https://nafiulis.me/altitude-over-depth.html" rel="alternate"/>
+  <published>2026-12-27T19:30:00+06:00</published>
+  <updated>2026-12-27T19:30:00+06:00</updated>
+  <author><name>Nafiul Islam</name></author>
+  <id>tag:nafiulis.me,2026-12-27:altitude-over-depth.html</id>
+  <summary type="text">Sometimes it matters more that you know what you can do with something rather than knowing that thing very, very well.</summary>
+  <category term="essay" label="essay"/>
+</entry>
 <entry>
   <title>Qwen4 and Muse Glimmer 1.5 have changed the game</title>
   <link href="https://nafiulis.me/qwen4-and-muse-glimmer-1-5-have-changed-the-game.html" rel="alternate"/>
